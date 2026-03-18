@@ -1,0 +1,9 @@
+{
+  "name": "tiktok-uploader",
+  "version": "1.0.0",
+  "description": "Upload videos to TikTok via TikTok Studio using Chrome CDP. Handles file upload, description/hashtag writing, and publishing.",
+  "author": "cymkube",
+  "license": "MIT",
+  "keywords": ["tiktok", "upload", "video", "cdp", "chrome", "social-media", "automation"],
+  "source": "openclaw-workspace"
+}
